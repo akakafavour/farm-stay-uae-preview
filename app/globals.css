@@ -87,3 +87,34 @@ details summary:hover{color:var(--clay)}
 .skip{position:absolute;left:16px;top:-70px;background:#171310;color:#fbf7ee;padding:12px 18px;z-index:60;border-radius:10px;font-weight:800;transition:top .2s}
 .skip:focus{top:12px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.btn:hover,.hv-card a:hover,.farmcard:hover img,.areatile:hover img{transform:none}}
+
+/* Mobile nav 2026-12-20: hamburger + Book a visit, same pattern Favour approved on Beulah.
+   Farm previously hid every nav link on mobile (home <=700px, inner pages <=640px). */
+.hv-actions,.headerActions{display:flex;align-items:center;gap:10px}
+.headerBook{display:none}
+.mobileMenu{display:none;position:relative;background:none;border-radius:0;padding:0}
+.mobileMenu summary{list-style:none;cursor:pointer;width:48px;height:48px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px}
+.mobileMenu summary::-webkit-details-marker{display:none}
+.mobileMenu .burger{display:grid;gap:5px}
+.mobileMenu .burger i{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;transition:transform .22s cubic-bezier(.32,.72,0,1),opacity .22s}
+.mobileMenu[open] .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.mobileMenu[open] .burger i:nth-child(2){opacity:0}
+.mobileMenu[open] .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobileMenu nav{position:absolute;top:calc(100% + 12px);right:0;z-index:30;width:224px;display:grid;padding:8px;background:var(--cream);color:var(--ink);border:1px solid #e7dbc4;border-radius:16px;box-shadow:0 24px 50px rgba(23,19,16,.30)}
+.mobileMenu nav a{display:flex;align-items:center;min-height:48px;padding:10px 14px;border-radius:10px;font-weight:700;font-size:16px}
+.mobileMenu nav a:active{background:#f1e7d3}
+.hv-actions .mobileMenu summary{border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.10);backdrop-filter:blur(10px);color:#fff}
+.headerActions .mobileMenu summary{border:1px solid #d8c8a8;background:#fff;color:var(--ink)}
+@media(max-width:700px){.hv-actions .mobileMenu{display:block}}
+@media(max-width:640px){
+.headerActions .mobileMenu{display:block}
+.headerWhatsApp{display:none!important}
+.headerBook{display:inline-flex;align-items:center;white-space:nowrap;background:#171310;color:#fbf7ee;font-weight:700;font-size:14px;padding:0 16px;min-height:48px;border-radius:999px}
+}
+@media(max-width:360px){.hv-book{padding:9px 12px}.headerBook{padding:0 12px}}
+@media(max-width:700px){.hv-brand{white-space:nowrap}.hv-nav{gap:12px}}
+@media(max-width:430px){.hv-nav{padding:14px}.hv-brand{font-size:15px;gap:8px}.hv-logo img{width:26px;height:25px}.hv-book{padding:9px 12px;font-size:13.5px}.hv-actions{gap:8px}}
+@media(max-width:360px){.hv-brand{font-size:0;gap:0}.hv-brand .hv-logo{font-size:initial}}
+.headerBrand{white-space:nowrap}
+@media(max-width:430px){.headerBrand{font-size:15px}.headerBook{font-size:13.5px;padding:0 13px}}
+@media(max-width:360px){.headerBrand{display:none}}

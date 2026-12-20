@@ -1,4 +1,4 @@
-import {Footer} from "../components/Chrome";
+import {Footer,MobileMenu} from "../components/Chrome";
 import {FARMS,AREAS,wa} from "../lib/data";
 const AREA_IMG:Record<string,string>={"Al Khatim":"/images/night.jpg","Al Bahyah":"/images/pool2.jpg","Ajban":"/images/majlis.jpg"};
 export default function Home(){return <><main>
@@ -12,7 +12,7 @@ export default function Home(){return <><main>
 <nav className="hv-nav" aria-label="Main">
 <a className="hv-brand" href="/"><span className="hv-logo"><img src="/images/logo.png" alt=""/></span>Farm Stay UAE</a>
 <span className="hv-links"><a href="/">Home</a><a href="/farms/">Farms</a><a href="/prices/">Prices &amp; rules</a><a href="/book/">Book</a></span>
-<a className="hv-book" href="/book/">Book a visit ↗</a>
+<span className="hv-actions"><a className="hv-book" href="/book/">Book a visit ↗</a><MobileMenu/></span>
 </nav>
 <div className="hv-word" aria-hidden="true">Farm Stay</div>
 <div className="hv-copy">
