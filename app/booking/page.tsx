@@ -1,12 +1,1 @@
-import type { Metadata } from "next";
-import { BookingConfigurator } from "@/components/Configurator";
-
-export const metadata: Metadata = {
-  title: "Check a date — Farm Stay UAE",
-  description:
-    "Build your stay: area, date, guests, day or night. See matching farms and from-price, then confirm on WhatsApp.",
-};
-
-export default function BookingPage() {
-  return <BookingConfigurator />;
-}
+export default function Page(){return <main style={{padding:40,fontFamily:"Georgia,serif"}}><meta httpEquiv="refresh" content="0;url=/book/" /><p>Booking has moved. <a href="/book/">Check your date</a></p></main>}
