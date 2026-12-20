@@ -5,7 +5,7 @@ export function Header({hideWhatsApp=false}:{hideWhatsApp?:boolean}={}){return <
 {!hideWhatsApp&&<a className="btn green" style={{padding:"11px 18px",minHeight:46}} href={wa("Hello Farm Stay UAE, I would like to check a date.")}>WhatsApp</a>}</div></header>}
 export function Footer(){return <footer style={{background:"#171310",color:"#f3ead9",marginTop:0}}><div className="wrap" style={{paddingTop:56,paddingBottom:56,display:"grid",gap:28}}>
 <h2 style={{fontSize:"clamp(34px,6vw,58px)",maxWidth:700}}>A whole farm, just for your family.</h2>
-<p style={{maxWidth:620,margin:0}}>12 privately owned farms in Al Khatim, Ajban and Al Bahyah, Abu Dhabi. Taking bookings since October 2024. Nothing is booked until we confirm on WhatsApp.</p>
+<p style={{maxWidth:620,margin:0}}>13 privately owned farms in Al Khatim, Ajban and Al Bahyah, Abu Dhabi. Taking bookings since October 2024. Nothing is booked until we confirm on WhatsApp.</p>
 <div style={{display:"flex",gap:14,flexWrap:"wrap"}}><a className="btn green" href={wa("Hello Farm Stay UAE, I would like to check a date.")}>Check a date on WhatsApp</a><a className="btn" href="/farms/">See the farms</a></div>
 <p style={{margin:0,opacity:.85}}>WhatsApp +971 50 454 6725 · Instagram @farm_stay_uae_ · Facebook Farm Stay UAE</p>
 <p style={{margin:0,opacity:.7,fontSize:14}}>© 2026 Farm Stay UAE</p></div></footer>}

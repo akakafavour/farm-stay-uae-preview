@@ -17,9 +17,9 @@ export default function Home(){return <><main>
 <div className="hv-word" aria-hidden="true">Farm Stay</div>
 <div className="hv-copy">
 <h1>A whole farm, just for your family.</h1>
-<p>12 private farms in Al Khatim, Ajban and Al Bahyah — each with its own pool, majlis and garden, and no other guests. Whole farm from <strong>AED 1,000</strong>.</p>
+<p>13 private farms in Al Khatim, Ajban and Al Bahyah — each with its own pool, majlis and garden, and no other guests. Whole farm from <strong>AED 1,000</strong>.</p>
 </div>
-<p className="hv-proof">12 farms&nbsp;&nbsp;·&nbsp;&nbsp;3 areas&nbsp;&nbsp;·&nbsp;&nbsp;private pool each</p>
+<p className="hv-proof">13 farms&nbsp;&nbsp;·&nbsp;&nbsp;3 areas&nbsp;&nbsp;·&nbsp;&nbsp;private pool each</p>
 <div className="hv-float">
 <img src="/images/night.jpg" alt="Farm pool lit up at night"/>
 <img src="/images/majlis.jpg" alt="Majlis seating ready for guests"/>
@@ -49,7 +49,7 @@ export default function Home(){return <><main>
 <p style={{maxWidth:640}}>Weekday, weekend and overnight prices vary. Send your date and we reply with the exact price and what is included.</p>
 <div className="catalog" style={{marginTop:26}}>
 {FARMS.slice(0,6).map(f=><article key={f.name} className="farmcard">
-<img src={f.img} alt={f.name}/>
+{f.img?<img src={f.img} alt={f.name}/>:<div role="img" aria-label={`${f.name} — photos on WhatsApp`} style={{position:"absolute",inset:0,background:"radial-gradient(circle at 78% 18%,#e8c98a 0 34px,transparent 35px),linear-gradient(160deg,#3a2a1c,#171310 72%)",color:"#f3ead9",padding:"24px 96px 24px 24px",fontWeight:800}}>Photos on WhatsApp — ask and we will send them.</div>}
 <div className="panel glass">
 <p style={{margin:0,fontWeight:800,color:"#9a4523"}}>{f.area} <span lang="ar">{f.ar}</span></p>
 <h3 style={{fontSize:26,marginTop:4}}>{f.name}</h3>
@@ -59,7 +59,7 @@ export default function Home(){return <><main>
 <a className="btn dark" style={{padding:"10px 16px",minHeight:44}} href={wa(`Hello Farm Stay UAE, is ${f.name.split(",")[0]} in ${f.area} free on my date?`)}>Ask →</a></div>
 </div></article>)}
 </div>
-<p style={{marginTop:24}}><a href="/farms/" style={{fontWeight:900,textDecoration:"underline"}}>See all 12 farms →</a></p>
+<p style={{marginTop:24}}><a href="/farms/" style={{fontWeight:900,textDecoration:"underline"}}>See all 13 farms →</a></p>
 </section>
 
 {/* How it works: Business Alliance ruled list, real rules only, no invented stats */}
